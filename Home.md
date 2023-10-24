@@ -1,5 +1,7 @@
 # rasfled2
 
+Language: English, Simple, CyberPunk, Technical, Corporate, Jive, Cajun
+
 RasFLED: 
 A Multi-Colored Light Strip Control Program for Raspberry Pi
 
