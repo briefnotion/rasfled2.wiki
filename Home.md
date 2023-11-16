@@ -22,7 +22,7 @@ By accessing the "Automobile" tab, users equipped with a CAM bus reader linked t
 
 Please note that much of the aforementioned information is subject to rapid changes, and the automobile module is inherently specific to the creator's vehicle make and model. Customization for other vehicles involves modifying the automobile CAM bus portion, including PID values and computation methodologies. Given the absence of a standardized internal car communication protocol, these adaptations are necessary.
 
-![](https://github.com/briefnotion/rasfled2/blob/main/demo_images/2023-11-07-122537_1024x600_scrot.png)
+![](https://github.com/briefnotion/rasfled2/blob/main/demo_images/2023-11-15-144538_1024x600_scrot.png)
 
 ### Module 4 - ADS-B Transponder Receiver:
 Module 4 accommodates an ADS-B transponder receiver, utilizing an RT radio receiver with an improvised antenna attached to the car's roof. Functioning autonomously, the Interface passively monitors flight logs, displaying status details via the ADSB tab. While its functionality primarily entails starting and stopping the flight aware system, users can also capture snapshots of the current status. Observing aircraft blips on the radar screen from distances of up to 100 miles adds an engaging dimension to long drives.
